@@ -2,14 +2,15 @@
 <html lang="es-419">
 <head>
 <meta charset="utf-8">
+<meta name="google-site-verification" content="ITxa_inRuPYXshXMjW5c9h8XO8YNBbA4dsuDdqyTWBI" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FormNote</title>
-<meta name="description" content="Una herramienta gratuita para revisar la técnica de béisbol en video: fotograma a fotograma, medición de ángulos y comparación de dos videos. Los videos se quedan en tu dispositivo.">
+<title>FormNote – Compara videos de bateo y pitcheo, gratis</title>
+<meta name="description" content="Herramienta gratuita de béisbol para jugadores jóvenes y sus padres. Pon dos videos de bateo o pitcheo lado a lado, avanza fotograma a fotograma, mide ángulos y consulta a la IA. Sin registro ni instalación. Los videos no salen de tu dispositivo.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="FormNote">
-<meta property="og:description" content="Una herramienta gratuita para revisar la técnica de béisbol en video: fotograma a fotograma, medición de ángulos y comparación de dos videos. Los videos se quedan en tu dispositivo.">
+<meta property="og:title" content="FormNote – Compara videos de bateo y pitcheo, gratis">
+<meta property="og:description" content="Herramienta gratuita de béisbol para jugadores jóvenes y sus padres. Pon dos videos de bateo o pitcheo lado a lado, avanza fotograma a fotograma, mide ángulos y consulta a la IA. Sin registro ni instalación. Los videos no salen de tu dispositivo.">
 <meta property="og:url" content="https://yatti3g-byte.github.io/form-note-es/">
 <meta property="og:image" content="https://yatti3g-byte.github.io/form-note-es/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -120,13 +121,14 @@ details.draw:not([open]) .g-tools,details.draw:not([open]) .g-edit{display:none}
 #tutbn button.go{background:#fff;color:#2f7d4f;font-weight:700}
 .brand{display:flex;gap:6px;align-items:baseline;font-size:12px;line-height:1.2;color:var(--mute);padding:0 2px}.brand b{color:var(--ink);font-size:13px}
 .ver{margin:4px 2px 12px;font-size:12px;color:var(--mute)}
+.about{margin:14px 2px 6px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}.about h2{margin:0 0 4px;font-size:14px;color:var(--ink)}.about h3{margin:10px 0 2px;font-size:13px;color:var(--ink)}.about p{margin:0;line-height:1.7}.about a{color:var(--acc)}
 .family{margin:14px 2px 6px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}.family h2{margin:0 0 4px;font-size:14px;color:var(--ink)}.family p{margin:0 0 6px;line-height:1.6}.family ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}.family li{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;padding:4px 0}.family li a,.family li b{color:var(--ink);min-width:6.5em}.family li a{color:var(--acc);font-weight:700}
 .g-sup{text-align:center}.g-sup[hidden]{display:none}.g-sup .lnk{display:inline-block;min-height:44px}
 html,body{height:auto;min-height:100%}
 body{display:block;padding:6px}
 #app{display:flex;flex-direction:column;gap:6px;height:calc(100vh - 12px);height:calc(100dvh - 12px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))}
 #foot{max-width:640px;margin:0 auto;padding-bottom:10px}
-@media (orientation:landscape) and (max-height:560px){.g-sup,.brand,.family,.ver{display:none}}
+@media (orientation:landscape) and (max-height:560px){.g-sup,.brand,.family,.ver,.about{display:none}}
 </style>
 </head>
 <body>
@@ -182,8 +184,9 @@ body{display:block;padding:6px}
 </div>
 </div>
 <div id="foot">
+<section class="about" id="about"><h2>Acerca de FormNote</h2><h3>Cuándo es útil</h3><p>Entre entrenamientos y partidos, revisa de inmediato un video de bateo o de pitcheo grabado con tu teléfono. En el banco o en casa, comprueba si esta semana se ve mejor que la anterior, o en qué se diferencia tu técnica de la de un jugador de referencia, alineando dos videos en el mismo momento. Los padres también pueden llevar un registro del progreso de sus hijos.</p><h3>Qué puedes hacer</h3><p>Avanza fotograma a fotograma, mide ángulos y compara dos videos lado a lado. Luego envía la imagen de la comparación y una pregunta ya preparada a una app de IA como ChatGPT o Claude. Consulta la <a href="help.html" target="_blank" rel="noopener">guía de uso</a> para ver los pasos.</p><h3>Preguntas frecuentes</h3><p><b>¿Es gratis?</b> Sí. Sin registro y sin instalar nada.<br><b>¿Se suben mis videos?</b> No. Los videos se procesan solo en tu dispositivo.<br><b>¿Qué videos sirven?</b> Videos horizontales o verticales grabados con tu teléfono. Ajusta en la configuración los fps con los que grabaste.</p></section>
+    <p class="ver" id="ver">FormNote 0.1 (prototipo)</p>
   <div class="g-sup" hidden><a class="lnk" id="supportlink" href="#" target="_blank" rel="noopener">☕ Apoya a DugoutTools</a></div>
-  <p class="ver" id="ver">FormNote 0.1 (prototipo)</p>
 </div>
 
 <div id="tutmask" hidden></div><div id="tutcard" hidden role="dialog" aria-live="polite"></div>
